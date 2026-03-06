@@ -26,13 +26,13 @@ mvn test
 Run a single test class (example):
 
 ```powershell
-mvn -Dtest=Basics.Test test
+mvn -Dtest=Basics.Inventory test
 ```
 
 Run a single test method (example):
 
 ```powershell
-mvn -Dtest=Basics.Test#testMethodName test
+mvn -Dtest=Basics.Inventory#testMethodName test
 ```
 
 ## Project structure
